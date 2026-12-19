@@ -1,0 +1,37 @@
+@import 'tailwindcss';
+@plugin 'daisyui' {
+	themes: false;
+}
+
+/* Kaizen theme: tweak these values to restyle the entire app. */
+@plugin 'daisyui/theme' {
+	name: 'kaizen';
+	default: true;
+	color-scheme: light;
+
+	--color-base-100: oklch(98% 0.005 95);
+	--color-base-200: oklch(95% 0.008 95);
+	--color-base-300: oklch(90% 0.012 95);
+	--color-base-content: oklch(25% 0.02 260);
+	--color-primary: oklch(62% 0.17 150);
+	--color-primary-content: oklch(98% 0.01 150);
+	--color-secondary: oklch(65% 0.14 250);
+	--color-secondary-content: oklch(98% 0.01 250);
+	--color-accent: oklch(75% 0.15 70);
+	--color-accent-content: oklch(25% 0.05 70);
+	--color-neutral: oklch(30% 0.02 260);
+	--color-neutral-content: oklch(96% 0.005 260);
+	--color-info: oklch(70% 0.13 235);
+	--color-success: oklch(68% 0.16 150);
+	--color-warning: oklch(80% 0.15 85);
+	--color-error: oklch(62% 0.21 25);
+
+	--radius-selector: 1rem;
+	--radius-field: 0.75rem;
+	--radius-box: 1rem;
+	--size-selector: 0.25rem;
+	--size-field: 0.25rem;
+	--border: 1px;
+	--depth: 0;
+	--noise: 0;
+}
